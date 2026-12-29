@@ -34,3 +34,6 @@ CARA MENJALANKAN:
 2. Install library dengan perintah pip install -r requirements.txt
 3. Jalankan perintah streamlit run app.py
 
+Link Dashboard Live : https://8asia-electricity-analysis.streamlit.app/
+
+
